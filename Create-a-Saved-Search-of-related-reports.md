@@ -6,8 +6,8 @@ Locate "Saved Search" as your record type in the Saved Search setup.
 Mindful naming of your searches will allow this search of searches. 
 
 Some examples of how I like to name searches include: 
-* Use brackets to isolate naming keys [Department Name]; [Report Type]; [Email Report].
-** [Sales] Upcoming Opportunities
-** [Email Report] Daily Purchase Orders Processed
-** [Quality Reports][Email Reports] Quality Team Daily Reporting Collection 
+/ * Use brackets to isolate naming keys [Department Name]; [Report Type]; [Email Report].
+/ ** [Sales] Upcoming Opportunities
+/ ** [Email Report] Daily Purchase Orders Processed
+/ ** [Quality Reports][Email Reports] Quality Team Daily Reporting Collection 
 
